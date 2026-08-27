@@ -91,6 +91,7 @@ app.get('/', (req, res) => {
 
 // Versioned API Routes with Rate Limiter
 app.use('/api/v1', apiLimiter, apiV1Router);
+app.use('/api', apiLimiter, apiV1Router); // Direct compatibility for Vercel/Netlify /api/* deployments
 
 // 404 Catch-All Handler
 app.use((req, res) => {

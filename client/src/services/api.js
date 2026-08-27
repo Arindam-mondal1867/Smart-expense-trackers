@@ -1,7 +1,18 @@
 import axios from 'axios';
 
+const getBaseURL = () => {
+  let url = import.meta.env.VITE_API_URL || '/api/v1';
+  // Remove trailing slashes
+  url = url.replace(/\/+$/, '');
+  // If user passed origin like https://server.com without /api, ensure /api/v1 prefix
+  if (url.startsWith('http') && !url.includes('/api')) {
+    url += '/api/v1';
+  }
+  return url;
+};
+
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || '/api/v1',
+  baseURL: getBaseURL(),
   withCredentials: true,
   headers: {
     'Content-Type': 'application/json',

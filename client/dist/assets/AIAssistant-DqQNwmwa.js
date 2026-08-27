@@ -1,4 +1,4 @@
-import{u as N,j as e}from"./vendor-query-BG3tL6Xg.js";import{r as i}from"./vendor-react-8mN1pooE.js";import{a as u}from"./index-CAd3eTe_.js";import{f as A}from"./formatters-D_b27nzC.js";import{Z as R,A as M,d as q,I as E,B as h,b as F,o as S}from"./vendor-icons-C-57dgvI.js";import"./vendor-export-CFXbBgXP.js";const D=()=>{var y;const g=i.useRef(null),[d,c]=i.useState([{sender:"ai",content:`🇮🇳 नमस्ते! I am **SmartExpense AI**, your personal Indian Rupee (₹) financial advisor powered by **Groq Llama-3.3-70B**.
+import{u as N,j as e}from"./vendor-query-BG3tL6Xg.js";import{r as i}from"./vendor-react-8mN1pooE.js";import{a as u}from"./index-BnCIqjg_.js";import{f as A}from"./formatters-D_b27nzC.js";import{Z as R,A as M,d as q,I as E,B as h,b as F,o as S}from"./vendor-icons-qo_8eTov.js";import"./vendor-export-CFXbBgXP.js";const D=()=>{var y;const g=i.useRef(null),[d,c]=i.useState([{sender:"ai",content:`🇮🇳 नमस्ते! I am **SmartExpense AI**, your personal Indian Rupee (₹) financial advisor powered by **Groq Llama-3.3-70B**.
 
 I can help you:
 • 📊 Optimize your monthly budget in ₹
